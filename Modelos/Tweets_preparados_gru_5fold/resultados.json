@@ -1,0 +1,145 @@
+{
+  "dataset": "C:\\Users\\Fumatusy\\Documents\\Universidad\\Semestre 8\\Redes Neuronales\\Entrega1\\Data\\Tweets_preparados.csv",
+  "model": "GRU",
+  "evaluation": "stratified_5_fold_oof",
+  "folds": 5,
+  "class_weighting": "inverse_frequency_balanced",
+  "final_class_weights": {
+    "negative": 0.5312866568565369,
+    "neutral": 1.5737723112106323,
+    "positive": 2.0731358528137207
+  },
+  "rows": 14485,
+  "hyperparameters": {
+    "max_vocab": 30000,
+    "min_freq": 2,
+    "max_len": 40,
+    "embedding_dim": 128,
+    "hidden_size": 128,
+    "num_layers": 1,
+    "bidirectional": true,
+    "dropout": 0.3,
+    "optimizer": "ADAM",
+    "learning_rate": 0.001,
+    "momentum": null,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "batch_size": 64,
+    "epochs": 30,
+    "patience": 5,
+    "seed": 42,
+    "balance_classes": true
+  },
+  "fold_results": [
+    {
+      "fold": 1,
+      "train_rows": 11588,
+      "validation_rows": 2897,
+      "vocab_size": 5866,
+      "class_weights": "{\"negative\": 0.531242847442627, \"neutral\": 1.5740288496017456, \"positive\": 2.0733582973480225}",
+      "best_epoch": 8,
+      "validation_loss": 0.585922066069571,
+      "validation_accuracy": 0.7766655160510874,
+      "validation_macro_f1": 0.7372024064637713
+    },
+    {
+      "fold": 2,
+      "train_rows": 11588,
+      "validation_rows": 2897,
+      "vocab_size": 5827,
+      "class_weights": "{\"negative\": 0.531242847442627, \"neutral\": 1.5740288496017456, \"positive\": 2.0733582973480225}",
+      "best_epoch": 7,
+      "validation_loss": 0.6124396357077091,
+      "validation_accuracy": 0.7632033137728684,
+      "validation_macro_f1": 0.731855770085685
+    },
+    {
+      "fold": 3,
+      "train_rows": 11588,
+      "validation_rows": 2897,
+      "vocab_size": 5804,
+      "class_weights": "{\"negative\": 0.5313159227371216, \"neutral\": 1.5740288496017456, \"positive\": 2.0722460746765137}",
+      "best_epoch": 6,
+      "validation_loss": 0.6131824571015632,
+      "validation_accuracy": 0.7725232999654815,
+      "validation_macro_f1": 0.7274151277825212
+    },
+    {
+      "fold": 4,
+      "train_rows": 11588,
+      "validation_rows": 2897,
+      "vocab_size": 5836,
+      "class_weights": "{\"negative\": 0.5313159227371216, \"neutral\": 1.573387622833252, \"positive\": 2.0733582973480225}",
+      "best_epoch": 6,
+      "validation_loss": 0.6050053565284899,
+      "validation_accuracy": 0.7652744218156714,
+      "validation_macro_f1": 0.7289129729013449
+    },
+    {
+      "fold": 5,
+      "train_rows": 11588,
+      "validation_rows": 2897,
+      "vocab_size": 5801,
+      "class_weights": "{\"negative\": 0.5313159227371216, \"neutral\": 1.573387622833252, \"positive\": 2.0733582973480225}",
+      "best_epoch": 6,
+      "validation_loss": 0.6272531686248474,
+      "validation_accuracy": 0.7780462547462893,
+      "validation_macro_f1": 0.7334000307306211
+    }
+  ],
+  "mean_fold_validation_loss": 0.6087605368064362,
+  "median_best_epoch": 6,
+  "oof_classification_report": {
+    "negative": {
+      "precision": 0.9072125744707821,
+      "recall": 0.7875220070422535,
+      "f1-score": 0.8431407197973729,
+      "support": 9088.0
+    },
+    "neutral": {
+      "precision": 0.565685019206146,
+      "recall": 0.720013037809648,
+      "f1-score": 0.6335866915244515,
+      "support": 3068.0
+    },
+    "positive": {
+      "precision": 0.6703827573392791,
+      "recall": 0.7745813653928725,
+      "f1-score": 0.7187250996015936,
+      "support": 2329.0
+    },
+    "accuracy": 0.7711425612702796,
+    "macro avg": {
+      "precision": 0.714426783672069,
+      "recall": 0.7607054700815913,
+      "f1-score": 0.7318175036411394,
+      "support": 14485.0
+    },
+    "weighted avg": {
+      "precision": 0.7967960619646604,
+      "recall": 0.7711425612702796,
+      "f1-score": 0.7787516457085021,
+      "support": 14485.0
+    }
+  },
+  "oof_confusion_matrix": [
+    [
+      7157,
+      1399,
+      532
+    ],
+    [
+      504,
+      2209,
+      355
+    ],
+    [
+      228,
+      297,
+      1804
+    ]
+  ],
+  "refit_training_loss": 0.49693299037323024,
+  "model_checkpoint": "gru_5fold_refit.pt",
+  "vocabulary": "vocabulario.joblib"
+}

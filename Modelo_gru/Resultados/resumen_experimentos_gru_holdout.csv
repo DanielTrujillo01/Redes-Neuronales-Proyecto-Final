@@ -1,0 +1,13 @@
+﻿csv,evaluation,folds,rows,validation_loss,accuracy,macro_f1,weighted_f1,optimizer,learning_rate,hidden_size,num_layers,bidirectional,dropout,class_weighting
+Data\Experimentos_limpieza\01_sin_urls_con_emojis.csv,holdout,1,14485,0.6479294267438054,0.7552640662754574,0.7149855039116596,0.7650479511547845,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\01_sin_urls_sin_emojis.csv,holdout,1,14485,0.6493434080921775,0.742147048671039,0.7060058802402471,0.7540048208812442,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\02_sin_hashtags_con_emojis.csv,holdout,1,14485,0.6458719136305685,0.7300655850880221,0.6966364907073676,0.743173805551311,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\02_sin_hashtags_sin_emojis.csv,holdout,1,14485,0.6526647158279103,0.7373144632378322,0.704857927945112,0.7499690890381943,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\03_sin_menciones_aerolineas_con_emojis.csv,holdout,1,14485,0.6353590992042342,0.7576803589920608,0.7159877227908024,0.7663058528315425,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\03_sin_menciones_aerolineas_sin_emojis.csv,holdout,1,14485,0.6430855574719763,0.772178115291681,0.7302636649324602,0.7787116840173751,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\04_contracciones_expandidas_con_emojis.csv,holdout,1,14485,0.6455417196705656,0.7549188816016569,0.7142137265795294,0.7645777042649602,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\04_contracciones_expandidas_sin_emojis.csv,holdout,1,14485,0.6647234200827822,0.762858129099068,0.7192968014731043,0.7700414584374816,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\05_sin_puntuacion_con_emojis.csv,holdout,1,14485,0.6968334351220111,0.7438729720400414,0.7061867695188524,0.7544884732667415,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\05_sin_puntuacion_sin_emojis.csv,holdout,1,14485,0.6836581730206223,0.7476700034518468,0.7117368373361197,0.7579472506096926,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\06_verbos_lematizados_con_emojis.csv,holdout,1,14485,0.6731859534992581,0.7587159130134622,0.718690098064117,0.7674991841443867,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced
+Data\Experimentos_limpieza\06_verbos_lematizados_sin_emojis.csv,holdout,1,14485,0.6723749857315313,0.7618225750776666,0.7193410613721379,0.7699145092198874,ADAM,0.001,64,1,False,0.5,inverse_frequency_balanced

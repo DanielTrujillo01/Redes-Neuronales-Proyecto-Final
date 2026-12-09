@@ -1,0 +1,41 @@
+{
+  "dataset": "C:\\Users\\Fumatusy\\Documents\\Universidad\\Semestre 8\\Redes Neuronales\\Entrega1\\Data\\Experimentos_limpieza\\01_sin_urls_con_emojis.csv",
+  "optimizer": "ADAM",
+  "selection_metric": "validation_loss",
+  "candidate_count": 5,
+  "architecture": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "bidirectional": false,
+    "embedding_dim": 64
+  },
+  "best_configuration": {
+    "learning_rate": 0.001,
+    "dropout": 0.5,
+    "best_epoch": 14,
+    "validation_loss": 0.6479294267438054,
+    "validation_accuracy": 0.7579383341003222,
+    "validation_macro_f1": 0.7171624535894529
+  },
+  "test_metrics": {
+    "test_loss": 0.637054333511533,
+    "test_accuracy": 0.7552640662754574,
+    "test_macro_f1": 0.7149855039116596
+  },
+  "cli_args": [
+    "--embedding-dim",
+    "64",
+    "--hidden-size",
+    "64",
+    "--num-layers",
+    "1",
+    "--no-bidirectional",
+    "--dropout",
+    "0.5",
+    "--learning-rate",
+    "0.001",
+    "--weight-decay",
+    "0.0001"
+  ],
+  "all_results_csv": "resultados_ajuste.csv"
+}

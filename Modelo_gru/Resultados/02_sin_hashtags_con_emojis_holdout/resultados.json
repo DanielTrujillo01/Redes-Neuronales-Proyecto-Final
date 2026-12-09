@@ -1,0 +1,102 @@
+{
+  "dataset": "C:\\Users\\Fumatusy\\Documents\\Universidad\\Semestre 8\\Redes Neuronales\\Entrega1\\Data\\Experimentos_limpieza\\02_sin_hashtags_con_emojis.csv",
+  "model": "GRU",
+  "clases": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "proporciones": {
+    "train": 0.65,
+    "validation": 0.15,
+    "test": 0.2
+  },
+  "filas": {
+    "train": 9415,
+    "validation": 2173,
+    "test": 2897
+  },
+  "vocab_size": 4951,
+  "hyperparameters": {
+    "max_vocab": 30000,
+    "min_freq": 2,
+    "max_len": 40,
+    "embedding_dim": 64,
+    "hidden_size": 64,
+    "num_layers": 1,
+    "bidirectional": false,
+    "dropout": 0.5,
+    "optimizer": "SGD",
+    "learning_rate": 0.001,
+    "momentum": 0.9,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "batch_size": 64,
+    "epochs": 30,
+    "patience": 5,
+    "seed": 42,
+    "balance_classes": true
+  },
+  "demojize": "emoji.demojize(language='en')",
+  "best_epoch": 30,
+  "best_validation_loss": 0.998961193655912,
+  "class_weighting": "inverse_frequency_balanced",
+  "class_weights": {
+    "negative": 0.5312905311584473,
+    "neutral": 1.5738883018493652,
+    "positive": 2.072875499725342
+  },
+  "test_loss": 0.9894577656114846,
+  "test_report": {
+    "negative": {
+      "precision": 0.7219983883964545,
+      "recall": 0.49284928492849284,
+      "f1-score": 0.585812356979405,
+      "support": 1818.0
+    },
+    "neutral": {
+      "precision": 0.3303471444568869,
+      "recall": 0.4812398042414356,
+      "f1-score": 0.39176626826029215,
+      "support": 613.0
+    },
+    "positive": {
+      "precision": 0.32634338138925295,
+      "recall": 0.5343347639484979,
+      "f1-score": 0.40520748576078114,
+      "support": 466.0
+    },
+    "accuracy": 0.4970659302726959,
+    "macro avg": {
+      "precision": 0.45956297141419805,
+      "recall": 0.5028079510394754,
+      "f1-score": 0.46092870366682615,
+      "support": 2897.0
+    },
+    "weighted avg": {
+      "precision": 0.5754821834256879,
+      "recall": 0.4970659302726959,
+      "f1-score": 0.5157011652732625,
+      "support": 2897.0
+    }
+  },
+  "test_confusion_matrix": [
+    [
+      896,
+      533,
+      389
+    ],
+    [
+      193,
+      295,
+      125
+    ],
+    [
+      152,
+      65,
+      249
+    ]
+  ],
+  "model_checkpoint": "gru_mejor_validacion.pt",
+  "vocabulary": "vocabulario.joblib"
+}
